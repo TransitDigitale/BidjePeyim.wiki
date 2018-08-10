@@ -20,13 +20,14 @@ The following required functionality is completed:
 
 User can :
 
- see a list of news related to Public Finances.
- search news and documents using Search bar.
- access budget(credit and expenditures) report of each Ministry.
- access "employment statistics on each ministry".
- access statistics related to nominations, termination and reintegration process.
- access and download text related to "Regulatory framework for budget"
- read the "About" page describing the role and mission of the 'Direction Generale du Budget'.
+* see a list of news related to Public Finances.
+*  search news and documents using Search bar.
+*  access budget(credit and expenditures) report of each Ministry.
+*  access "employment statistics on each ministry".
+*  access statistics related to nominations, termination and reintegration process.
+*  access and download text related to "Regulatory framework for budget"
+*  read the "About" page describing the role and mission of the 'Direction Generale du Budget'.
+
 The following optional features are implemented:
 
  App can send Push notification when there's a new content added.
