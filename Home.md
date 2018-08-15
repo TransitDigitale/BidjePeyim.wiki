@@ -11,7 +11,7 @@ Des objectifs sont naturellement assignés au projet ; ils sont d’ordre géné
 * Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;
 ### Objectifs spécifiques
 * Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;
-*  Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;
+*  Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements du personnel dans l'administration d'Etat ;
 *  Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ;
 Time spent: 3 hours spent in total
 
