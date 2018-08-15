@@ -43,7 +43,7 @@ The following additional features are implemented:
  List anything else that you can get done to improve the app functionality!
 1. 123
 
-##CHRONOGRAMME DES ACTIVITES
+## CHRONOGRAMME DES ACTIVITES
 
 1. SPRINT 1
 1. SPRINT 2
