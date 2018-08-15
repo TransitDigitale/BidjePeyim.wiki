@@ -7,12 +7,12 @@ BidjePeyim gives access to various draft laws of finance, the legal and regulato
 Des objectifs sont naturellement assignés au projet ; ils sont d’ordre général et spécifique.
 
 ### Objectif général
-	Promouvoir la transparence budgétaire au niveau de l'administration d'Etat ;
- Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;
+* Promouvoir la transparence budgétaire au niveau de l'administration d'Etat ;
+* Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;
 ### Objectifs spécifiques
- Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;
- Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;
- Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ;
+* Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;
+*  Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;
+*  Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ;
 Time spent: 3 hours spent in total
 
 ## USER STORIES
