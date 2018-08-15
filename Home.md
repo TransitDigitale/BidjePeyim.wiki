@@ -30,11 +30,15 @@ User can :
 
 The following optional features are implemented:
 
- App can send Push notification when there's a new content added.
- Data can persist on device.
+* App can send Push notification when there's a new content added.
+* Data can persist on device.
+
 The following bonus features are implemented:
 
-	User can click on a link and redirected to his/her personal web-based email of the 'Direction Generale du Budget'.
+* User can click on a link and redirected to his/her personal web-based email of the 'Direction Generale du Budget'.
+
 The following additional features are implemented:
+1. 456
 
  List anything else that you can get done to improve the app functionality!
+1. 123
