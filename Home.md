@@ -23,16 +23,22 @@ Chronogramme d'activités<br />
 <h2>Objectifs</h2>
 
 <p>Des objectifs sont naturellement assignés au projet ; ils sont d’ordre général et spécifique.</p>
-### Objectif général
 
- Promouvoir la transparence budgétaire au niveau de l'administration d'Etat ;
- Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;
+<h3>Objectif général</h3>
 
-### Objectifs spécifiques
+<ul>
+<li>Promouvoir la transparence budgétaire au niveau de l'administration d'Etat ;</li>
+ <li>Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;</li>
+</ul>
 
- Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;
- Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;
- Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ; 
+<h3>Objectifs spécifiques</h3>
+
+<ul>
+<li>Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;</li>
+ <li>Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;</li>
+ <li>Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ;</li>
+</ul>
+
 <h2>Contraintes</h2>
 <h2>Strategie de mise en oeuvre</h2>
 <h2>Resultats attendus</h2>
