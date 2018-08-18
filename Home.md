@@ -21,6 +21,18 @@ Chronogramme d'activités<br />
 <p>(BidjePeyim est une application mobile sous android pour la publication des projets de lois de finances, du cadre légal et réglementaire du budget haïtien, de rapports sur la situation financière et de l'emploi dans l’administration d'Etat.)</p>
 
 <h2>Objectifs</h2>
+
+<p>Des objectifs sont naturellement assignés au projet ; ils sont d’ordre général et spécifique.</p>
+### Objectif général
+
+ Promouvoir la transparence budgétaire au niveau de l'administration d'Etat ;
+ Rendre accessibles les informations relatives aux prévisions de dépenses de l'Etat central ;
+
+### Objectifs spécifiques
+
+ Publier au moins quatre lois de finances passées et celle en vigueur (en cours d'application) ;
+ Communiquer des statistiques sur le niveau de l'emploi, la masse salariale et les mouvements dans les entités ;
+ Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ; 
 <h2>Contraintes</h2>
 <h2>Strategie de mise en oeuvre</h2>
 <h2>Resultats attendus</h2>
