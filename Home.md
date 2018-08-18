@@ -11,12 +11,15 @@ Budget<br />
 Chronogramme d'activités<br />
 
 # BidjePeyim
+
+
+<h2>Contexte et justification</h2>
+<h2>Description</h2>
+
 <p>BidjePeyim gives access to various draft laws of finance, the legal and regulatory framework of the Haitian budget, statistics on the financial situation and employment in the state administration.</p>
 
 <p>(BidjePeyim est une application mobile sous android pour la publication des projets de lois de finances, du cadre légal et réglementaire du budget haïtien, de rapports sur la situation financière et de l'emploi dans l’administration d'Etat.)</p>
 
-<h2>Contexte et justification</h2>
-<h2>Description</h2>
 <h2>Objectifs</h2>
 <h2>Contraintes</h2>
 <h2>Strategie de mise en oeuvre</h2>
