@@ -71,6 +71,16 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <p>BidjePeyim doit être dotée des fonctionnalités suivantes :</p>
 
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
 <h3>Données à prendre en compte</h3>
 
 <p>Les données suivantes sont à prendre en compte :</p>
