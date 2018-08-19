@@ -4,6 +4,10 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <ol type="A">
 <li>Contexte</li>
 
+<ul>
+<li>p</li>
+</ul>
+
 
 
 <li>Caractéristiques fonctionnels</li>
