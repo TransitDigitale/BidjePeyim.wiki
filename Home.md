@@ -15,7 +15,7 @@ Résultats attendus<br />
 
 
 <h2>Contexte</h2>
-<h2 id="ancre2">Description</h2>
+<p>Le projet de ...</p>
 
 <p>BidjePeyim gives access to various draft laws of finance, the legal and regulatory framework of the Haitian budget, statistics on the financial situation and employment in the state administration.</p>
 
