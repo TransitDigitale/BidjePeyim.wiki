@@ -4,11 +4,17 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <ol type="A" start="A">
 <li>Contexte</li>
 
-* Objectif general
-* Acteurs
-* Existant
+<ul>
+<li>Objectif general
+<li>Acteurs
+<li>Existant
+</ul>
 
+</ol>
+
+<ol type="A" start="B">
 <li>Caractéristiques fonctionnels</li>
+</ol>
 
 
 
