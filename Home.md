@@ -92,3 +92,14 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <h2>Réalisation, Installation et livraison<br />
 <h2>Résultats attendus</h2>
+
+<p>Au terme des travaux de réalisation de l'application BidjePeyim</p>
+
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
