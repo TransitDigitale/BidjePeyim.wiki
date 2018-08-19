@@ -68,5 +68,13 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <h2>Existant</h2>
 <h2>Caractéristiques fonctionnels</h2>
 <h2>Données à prendre en compte</h2>
+
+<p>Les données suivantes sont à prendre en compte :</p>
+
+<ul>
+<li>les données du SYSDEP pour les autorisations mensuelles de dépenses, les montants réels mensuels décaissés par le Trésor, le taux d'absorption des crédits par ministère, la répartition des deux types d'allocations (de crédits, fonctionnement et investissement), les différents projets pour l'exercice fiscal en cours et les dépenses afférentes, etc. ; </li>
+<li>les données du SYSPAY pour les mouvements, le niveau de l'emploi dans l'administration, la répartition des emplois sur tout le territoire national, le nombre de fonctionnaires par ministère, l'effectif des femmes dans les entités, etc.</li>
+</ul>
+
 <h2>Réalisation, Installation et livraison<br />
 <h2>Résultats attendus</h2>
