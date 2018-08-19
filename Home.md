@@ -2,7 +2,7 @@
 Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Conzague, Delmas, Haïti</h1>
 
 <ol type="A" start="A">
-<li>Contexte</li>
+<li><a href="#contexte">Contexte</a></li>
 </ol>
 
 <ul>
@@ -33,7 +33,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 # BidjePeyim
 
 
-<h2>Contexte</h2>
+<h2 id="contexte">Contexte</h2>
 <p>Le projet de ...</p>
 
 <p>BidjePeyim gives access to various draft laws of finance, the legal and regulatory framework of the Haitian budget, statistics on the financial situation and employment in the state administration.</p>
