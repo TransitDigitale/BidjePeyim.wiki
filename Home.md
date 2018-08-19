@@ -3,22 +3,30 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <ol type="A" start="A">
 <li>Contexte</li>
+</ol>
 
 <ul>
-<li>Objectif general
+<li><a href="#objectifs">Objectifs</li>
 <li>Acteurs
 <li>Existant
 </ul>
 
-</ol>
 
-<ol type="A" start="B">
+
+<ol type="A" start="2">
 <li>Caractéristiques fonctionnels</li>
 </ol>
 
+<ul>
+<li>Fonctions à remplir</li>
+<li>Données à prendre en compte</li>
+</ul>
 
-
+<ol type="A" start="3">
 <li>Réalisation, Installation et livraison</li>
+</ol>
+
+<ol type="A" start="4">
 <li>Résultats attendus</li>
 </ol>
 
@@ -32,7 +40,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <p>(BidjePeyim est une application mobile sous android pour la publication des projets de lois de finances, du cadre légal et réglementaire du budget haïtien, de rapports sur la situation financière et de l'emploi dans l’administration d'Etat.)</p>
 
-<h2>Objectifs</h2>
+<h2 id="objectifs">Objectifs</h2>
 
 <p>Des objectifs sont naturellement assignés au projet ; ils sont d’ordre général et spécifique.</p>
 
