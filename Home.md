@@ -1,7 +1,7 @@
 # Projet de réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Conzague, Delmas, Haïti
 
 Contexte et justification<br />
-Description<br />
+<a href="#ancre2">Description</a><br />
 Objectifs<br />
 Contraintes<br />
 Résultats attendus<br />
@@ -14,7 +14,7 @@ Chronogramme d'activités<br />
 
 
 <h2>Contexte et justification</h2>
-<h2>Description</h2>
+<h2 id="ancre2">Description</h2>
 
 <p>BidjePeyim gives access to various draft laws of finance, the legal and regulatory framework of the Haitian budget, statistics on the financial situation and employment in the state administration.</p>
 
