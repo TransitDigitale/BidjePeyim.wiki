@@ -6,9 +6,9 @@ Contexte<br />
 Acteurs<br />
 Existant<br />
 Caractéristiques fonctionnels<br />
-Fonctions a remplir<br />
-Donnees a prendre en compte<br />
-Realisation, Installation et livraison<br />
+Fonctions à remplir<br />
+Données à prendre en compte<br />
+Réalisation, Installation et livraison<br />
 Résultats attendus<br />
 
 # BidjePeyim
