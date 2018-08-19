@@ -2,17 +2,21 @@
 Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Conzague, Delmas, Haïti</h1>
 
 <ol type="A">
-<li>Contexte<br />
+<li>Contexte</li>
+
 <ul>
 <li>Objectifs</li>
 <li>Acteurs</li>
 <li>Existant</li>
 </ul>
+
 <li>Caractéristiques fonctionnels</li>
+
 <ul>
-<li>Fonctions à remplir<br />
+<li>Fonctions à remplir</li>
 <li>Données à prendre en compte</li>
 </ul>
+
 <li>Réalisation, Installation et livraison</li>
 <li>Résultats attendus</li>
 </ol>
