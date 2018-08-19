@@ -4,18 +4,11 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <ol type="A">
 <li>Contexte</li>
 
-<ul>
-<li>Objectifs</li>
-<li>Acteurs</li>
-<li>Existant</li>
-</ul>
+
 
 <li>Caractéristiques fonctionnels</li>
 
-<ul>
-<li>Fonctions à remplir</li>
-<li>Données à prendre en compte</li>
-</ul>
+
 
 <li>Réalisation, Installation et livraison</li>
 <li>Résultats attendus</li>
