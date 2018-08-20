@@ -24,7 +24,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 </ul>
 
 <ol type="A" start="3">
-<li>Réalisation, Installation et livraison</li>
+<li><a href="#realisation">Réalisation, soumission et présentation</a></li>
 </ol>
 
 <ol type="A" start="4">
@@ -91,9 +91,9 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <li>les données du SYSPAY pour les mouvements, le niveau de l'emploi dans l'administration, la répartition des emplois sur tout le territoire national, le nombre de fonctionnaires par ministère, l'effectif des femmes dans les entités, etc.</li>
 </ul>
 
-<h2>Réalisation, livraison et présentation<br />
+<h2 id="realisation">Réalisation, soumission et présentation<br />
 
-<p>Suivant les recommandations de Monsieur Carly BAJA, instructor codepath, principal responsable du bootcamp, tous les projets devront être disponible sur la plateforme dédiée au plus tard le 23 août 2018 pour être présente à tous la trentaine de participants et a des professionnels intéressés du secteur le 25 du même mois.</p>
+<p>Suivant les recommandations de Monsieur Carly BAJA, instructor codepath, principal responsable du bootcamp, le projet, comme tous les autres projets d'ailleurs, devra être disponible sur la plateforme dédiée au plus tard le 23 août 2018 pour être présenté à toute la trentaine de participants et à des professionnels intéressés du secteur le 25 du même mois.</p>
 
 <h2>Résultats attendus</h2>
 
