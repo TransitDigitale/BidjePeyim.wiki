@@ -1,1 +1,1 @@
-Team members : Fabrice Ledan, Célande Pierre et Joseph Colin
+Team members : Fabrice Ledan, Célande Pierre et Jephte Colin
