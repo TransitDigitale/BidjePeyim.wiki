@@ -91,7 +91,10 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <li>les données du SYSPAY pour les mouvements, le niveau de l'emploi dans l'administration, la répartition des emplois sur tout le territoire national, le nombre de fonctionnaires par ministère, l'effectif des femmes dans les entités, etc.</li>
 </ul>
 
-<h2>Réalisation, Installation et livraison<br />
+<h2>Réalisation, livraison et présentation<br />
+
+<p>Suivant les recommandations de Monsieur Carly BAJA, instructor codepath, principal responsable du bootcamp, tous les projets devront être disponible sur la plateforme dédiée au plus tard le 23 août 2018 pour être présente à tous la trentaine de participants et a des professionnels intéressés du secteur le 25 du même mois.</p>
+
 <h2>Résultats attendus</h2>
 
 <p>Au terme des travaux de réalisation de l'application BidjePeyim</p>
