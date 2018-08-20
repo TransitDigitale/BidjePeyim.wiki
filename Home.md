@@ -70,9 +70,9 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <li>affichage de statistiques liées à l'emploi ;</li>
 <li>affichage de tableaux de bord ;</li>
 <li>Recherche dans les documents disponibles ;</li>
-<li></li>
-<li></li>
-<li></li>
+<li>partage de news ; </li>
+<li>partage de dashboards ;</li>
+<li>alerte de notification ;</li>
 <li></li>
 <li></li>
 </ul>
