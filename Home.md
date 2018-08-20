@@ -2,34 +2,15 @@
 <br />
 Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Conzague, Delmas, Haïti</h1>
 
-<ol type="A" start="A">
-<li><a href="#contexte">Contexte et justification</a></li>
-</ol>
-
-<ul>
-<li><a href="#objectifs">Objectifs</li>
-<li><a href="#acteurs">Acteurs</a></li>
-<li>Existant</li>
-</ul>
-
-
-
-<ol type="A" start="2">
-<li>Caractéristiques fonctionnels</li>
-</ol>
-
-<ul>
-<li>Fonctions à remplir</li>
-<li><a href="#donnees">Données à prendre en compte</a></li>
-</ul>
-
-<ol type="A" start="3">
-<li><a href="#realisation">Réalisation, soumission et présentation</a></li>
-</ol>
-
-<ol type="A" start="4">
-<li>Résultats attendus</li>
-</ol>
+<a href="#contexte">A. Contexte et justification</a><br />
+<a href="#objectifs">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Objectifs</a><br />
+<a href="#acteurs">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Acteurs</a><br />
+<a href="#existant">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Existant</a><br />
+<a href="#caracteristiques">B. Caractéristiques fonctionnelles</a><br />
+<a href="#fonctions">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Fonctions à remplir</a><br />
+<a href="#donnees">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Données à prendre en compte</a><br />
+<a href="#realisation">C. Réalisation, soumission et présentation</a><br />
+<a href="#resultats">D. Résultats attendus</a>
 
 # BidjePeyim
 
@@ -71,23 +52,29 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <p>Ils bénéficieront au besoin du support et de l'appui indéfectibles des nombreux TA et accompagnateurs du bootcamp.</p>
 
-<h2>Existant</h2>
-<h2>Caractéristiques fonctionnels</h2>
-<h3>Fonctions à remplir</h3>
+<h2 id="existant">Existant</h2>
+<h2 id="caracteristiques">Caractéristiques fonctionnelles</h2>
+<h3 id="fonctions">Fonctions à remplir</h3>
 
-<p>BidjePeyim doit être dotée des fonctionnalités suivantes :</p>
+<p>Les fonctionnalités de l'application seront liées à l'expérience utilisateur attendue et à la prise en charge de la gestion de l'application par les techniciens du maître d'ouvrage qui ne seront pas forcément des développeurs. Bref, elles traduisent les besoins opérationnels auxquels l'application BidjePeyim doivent répondre :</p>
 
 <ul>
+<li>gestion des référentiels (actualités, ) ;</li>
 <li>insertion de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
 <li>modification de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
 <li>suppression de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
 <li>gestion des profils utilisateurs ;</li>
 <li>gestions des comptes utilisateurs ;</li>
 <li>gestion des comptes administrateurs ;</li>
-<li>gestion (insertion, modification et suppression) des news par l'utilisation d'interface utilisateur ; </li>
+<li>affichage d'états financiers  ; </li>
+<li>affichage de statistiques liées à l'emploi ;</li>
+<li>affichage de tableaux de bord ;</li>
+<li>Recherche dans les documents disponibles ;</li>
 <li></li>
 <li></li>
-<li>insertion</li>
+<li></li>
+<li></li>
+<li></li>
 </ul>
 
 <h3 id="donnees">Données à prendre en compte</h3>
@@ -103,15 +90,15 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <p>Suivant les recommandations de Monsieur Carly BAJA, instructor codepath, principal responsable du bootcamp, le projet, comme tous les autres projets d'ailleurs, devra être disponible sur la plateforme dédiée au plus tard le 23 août 2018 pour être présenté à toute la trentaine de participants et à des professionnels intéressés du secteur le 25 du même mois.</p>
 
-<h2>Résultats attendus</h2>
+<h2 id="resultats">Résultats attendus</h2>
 
-<p>Au terme des travaux de réalisation de l'application BidjePeyim</p>
+<p>Au terme des travaux de réalisation de l'application BidjePeyim :</p>
 
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>les techniciens administrateurs sans connaissance des notions de développement d'application peuvent insérer, modifier ou supprimer des actualités ;</li>
+<li>les états financiers mensuels sont disponibles ;</li>
+<li>cinq lois de finances et les lois de finances en vigueur sont accessibles ;</li>
+<li>les statistiques liées à l'emploi, aux mouvements dans l'administration d'Etat sont accessibles ;</li>
+<li>les tableaux de bord lies aux risques budgétaires sont accessibles ;</li>
+<li>les news en rapport aux finances publiques haïtiennes sont accessibles ;</li>
 </ul>
