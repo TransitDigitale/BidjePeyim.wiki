@@ -8,8 +8,8 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <ul>
 <li><a href="#objectifs">Objectifs</li>
-<li>Acteurs
-<li>Existant
+<li><a href="#acteurs">Acteurs</a></li>
+<li>Existant</li>
 </ul>
 
 
@@ -65,7 +65,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
  <li>Publier mensuellement le niveau des autorisations de dépenses dans les entités étatiques ;</li>
 </ul>
 
-<h2>Acteurs</h2>
+<h2 id="acteurs">Acteurs</h2>
 
 <p>Pour la réalisation de l'application, une équipe composée de Fabrice Ledan, Célande Pierre et Joseph Colin a été constituée par Monsieur Carly Baja, responsable du bootcamp. Ces trois participants s'entendront pour choisir un projet propre.</p>
 
