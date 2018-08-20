@@ -78,13 +78,16 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <p>BidjePeyim doit être dotée des fonctionnalités suivantes :</p>
 
 <ul>
+<li>insertion de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
+<li>modification de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
+<li>suppression de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
+<li>gestion des profils utilisateurs ;</li>
+<li>gestions des comptes utilisateurs ;</li>
+<li>gestion des comptes administrateurs ;</li>
+<li>gestion (insertion, modification et suppression) des news par l'utilisation d'interface utilisateur ; </li>
 <li></li>
 <li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>insertion</li>
 </ul>
 
 <h3 id="donnees">Données à prendre en compte</h3>
