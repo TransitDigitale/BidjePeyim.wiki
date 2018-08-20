@@ -20,7 +20,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <ul>
 <li>Fonctions à remplir</li>
-<li>Données à prendre en compte</li>
+<li><a href="#donnees">Données à prendre en compte</a></li>
 </ul>
 
 <ol type="A" start="3">
@@ -67,7 +67,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 
 <h2 id="acteurs">Acteurs</h2>
 
-<p>Pour la réalisation de l'application, une équipe composée de Fabrice Ledan, Célande Pierre et Joseph Colin a été constituée par Monsieur Carly Baja, responsable du bootcamp. Ces trois participants s'entendront pour choisir un projet propre.</p>
+<p>Pour la réalisation de l'application, une équipe composée de Fabrice <b>LEDAN</b>, Célande <b>PIERRE</b> et Joseph <b>COLIN</b> a été constituée par Monsieur Carly <b>BAJA</b>, responsable du bootcamp. Ces trois participants s'entendront pour choisir un projet propre.</p>
 
 <p>Ils bénéficieront au besoin du support et de l'appui indéfectibles des nombreux TA et accompagnateurs du bootcamp.</p>
 
@@ -87,7 +87,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <li></li>
 </ul>
 
-<h3>Données à prendre en compte</h3>
+<h3 id="donnees">Données à prendre en compte</h3>
 
 <p>Les données suivantes sont à prendre en compte :</p>
 
