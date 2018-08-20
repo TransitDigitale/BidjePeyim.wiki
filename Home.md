@@ -59,7 +59,7 @@ Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans 
 <p>Les fonctionnalités de l'application seront liées à l'expérience utilisateur attendue et à la prise en charge de la gestion de l'application par les techniciens du maître d'ouvrage qui ne seront pas forcément des développeurs. Bref, elles traduisent les besoins opérationnels auxquels l'application BidjePeyim doivent répondre :</p>
 
 <ul>
-<li>gestion des référentiels (actualités, ) ;</li>
+<li>gestion des référentiels (actualités, états financiers, etc. ) ;</li>
 <li>insertion de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
 <li>modification de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
 <li>suppression de news par l'utilisation d'interface utilisateur (e-formulaire) ;</li>
