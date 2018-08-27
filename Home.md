@@ -1,6 +1,6 @@
 <h1>CAHIER DES CHARGES<br/>
 <br />
-Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Conzague, Delmas, Haïti</h1>
+Réalisation d'une application mobile dénommée "BidjePeyim" sous android dans le cadre du "Bootcamp CODEPATH" du 3 juillet au 25 août 2018 à St Louis Gonzague, Delmas, Haïti</h1>
 
 <a href="#contexte">A. Contexte et justification</a><br />
 <a href="#objectifs">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Objectifs</a><br />
